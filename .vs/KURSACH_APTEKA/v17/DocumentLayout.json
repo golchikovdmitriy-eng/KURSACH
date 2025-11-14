@@ -1,0 +1,318 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|c:\\users\\golch\\downloads\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u043C\u0434\u043A 03.02\\kursach_apteka\\kursach_apteka\\producteditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\producteditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|c:\\users\\golch\\downloads\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u043C\u0434\u043A 03.02\\kursach_apteka\\kursach_apteka\\orderswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\orderswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\kursach_apteka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|c:\\users\\golch\\downloads\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u043C\u0434\u043A 03.02\\kursach_apteka\\kursach_apteka\\employeewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\employeewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|c:\\users\\golch\\downloads\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u043C\u0434\u043A 03.02\\kursach_apteka\\kursach_apteka\\customerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\customerswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|c:\\users\\golch\\downloads\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u043C\u0434\u043A 03.02\\kursach_apteka\\kursach_apteka\\customereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\customereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|c:\\users\\golch\\downloads\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u043C\u0434\u043A 03.02\\kursach_apteka\\kursach_apteka\\createorderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\createorderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|c:\\users\\golch\\downloads\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u043C\u0434\u043A 03.02\\kursach_apteka\\kursach_apteka\\categoryeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\categoryeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|c:\\users\\golch\\downloads\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u043C\u0434\u043A 03.02\\kursach_apteka\\kursach_apteka\\cartwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\cartwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\kursach_apteka\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|c:\\users\\golch\\downloads\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u043C\u0434\u043A 03.02\\kursach_apteka\\kursach_apteka\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\kursach_apteka\\employeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\employeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|c:\\users\\golch\\downloads\\\u0443\u0447\u0451\u0431\u0430\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u043C\u0434\u043A 03.02\\kursach_apteka\\kursach_apteka\\productsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\productsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\kursach_apteka\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\kursach_apteka\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\kursach_apteka\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\kursach_apteka\\usereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\usereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\kursach_apteka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EEDABC0F-73A8-4721-929F-1D42B2DD910D}|KURSACH_APTEKA\\KURSACH_APTEKA.csproj|solutionrelative:kursach_apteka\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\ProductEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\ProductEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\ProductEditWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\ProductEditWindow.xaml.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:22:48.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\OrdersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\OrdersWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\OrdersWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\OrdersWindow.xaml.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:22:43.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\EmployeeWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\EmployeeWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\EmployeeWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\EmployeeWindow.xaml.cs",
+              "ViewState": "AQIAAMsAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:22:27.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\CustomersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\CustomersWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\CustomersWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\CustomersWindow.xaml.cs",
+              "ViewState": "AQIAAEkAAAAAAAAAAAA/wAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:22:23.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\CustomerEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\CustomerEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\CustomerEditWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\CustomerEditWindow.xaml.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:22:18.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateOrderWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\CreateOrderWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\CreateOrderWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\CreateOrderWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\CreateOrderWindow.xaml.cs",
+              "ViewState": "AQIAAIwAAAAAAAAAAAAswAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:22:10.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\CategoryEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\CategoryEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\CategoryEditWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\CategoryEditWindow.xaml.cs",
+              "ViewState": "AQIAAEoAAAAAAAAAAAAswAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:22:06.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\MainWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\MainWindow.xaml.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAxwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:08:53.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\CartWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\CartWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\CartWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\CartWindow.xaml.cs",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAIwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:22:00.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\AdminWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\AdminWindow.xaml.cs",
+              "ViewState": "AQIAALcBAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T17:21:29.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductsExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\ProductsExtensions.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\ProductsExtensions.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\ProductsExtensions.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\ProductsExtensions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:19:27.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\EmployeeWindow.xaml",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\EmployeeWindow.xaml",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\EmployeeWindow.xaml",
+              "RelativeToolTip": "KURSACH_APTEKA\\EmployeeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-13T11:37:23.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\LoginWindow.xaml.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAwwCsAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:58:57.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\UserEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\UserEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\UserEditWindow.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\UserEditWindow.xaml.cs",
+              "ViewState": "AQIAAE8AAAAAAAAAAADwv1wAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:53:43.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\App.config",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\App.config",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\App.config",
+              "RelativeToolTip": "KURSACH_APTEKA\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-13T10:50:56.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\App.xaml.cs",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\App.xaml.cs",
+              "RelativeToolTip": "KURSACH_APTEKA\\App.xaml.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAswBUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:50:33.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\Model1.edmx",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\Model1.edmx",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "KURSACH_APTEKA\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-13T10:37:27.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KURSACH_APTEKA\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\golch\\Downloads\\\u0423\u0427\u0401\u0411\u0410\\\u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u041B\u043E\u0433\u0438\u0441\u0442\u0438\u043A\u0430 \u041C\u0414\u041A 03.02\\KURSACH_APTEKA\\KURSACH_APTEKA\\MainWindow.xaml",
+              "RelativeToolTip": "KURSACH_APTEKA\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-13T10:08:54.506Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
